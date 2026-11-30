@@ -30,7 +30,7 @@ const SLEEVE_MAX_USDC = 300_000_000n; // 300 USDC sleeve cap
 const DUST_USDC = 105_000_000n; // sell the whole bucket when it is worth <= 105 USDC
 const EMA_SPAN = 60;
 const HYST_BPS = 10; // +/-10 bps band around EMA(60) for the core
-const REV3_THR_BPS = 8; // 3-bar return threshold (bps) for the sleeve
+const REV3_THR_BPS = 6; // 3-bar return threshold (bps) for the sleeve
 const SLEEVE_CLOCK_K = 4; // check the sleeve every 4th bar the core does not act on
 const MAX_SLIPPAGE_BPS = 100; // 1% past the close, same as the house baselines
 const WARMUP_CLOSES = 63; // bars of history before the first trade (matches the backtest)
